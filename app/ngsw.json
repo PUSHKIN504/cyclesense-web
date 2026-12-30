@@ -1,0 +1,84 @@
+{
+  "configVersion": 1,
+  "timestamp": 1798593959695,
+  "index": "/cyclesense-web/app/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/cyclesense-web/app/chunk-BS5zkKbx.js",
+        "/cyclesense-web/app/chunk-C1S25c3p.js",
+        "/cyclesense-web/app/chunk-CbDfCCw6.js",
+        "/cyclesense-web/app/chunk-CiGAJDy8.js",
+        "/cyclesense-web/app/chunk-D-bKlIP9.js",
+        "/cyclesense-web/app/chunk-D4R8nZct.js",
+        "/cyclesense-web/app/chunk-DIlvfR5T.js",
+        "/cyclesense-web/app/chunk-DfL3YGVQ.js",
+        "/cyclesense-web/app/chunk-DyGQA8at.js",
+        "/cyclesense-web/app/chunk-Lcr4nHB2.js",
+        "/cyclesense-web/app/chunk-QBnAu9yj.js",
+        "/cyclesense-web/app/chunk-WXZj8FlC.js",
+        "/cyclesense-web/app/chunk-lf_ehjO1.js",
+        "/cyclesense-web/app/icono-192.png",
+        "/cyclesense-web/app/icono-512.png",
+        "/cyclesense-web/app/icono.svg",
+        "/cyclesense-web/app/index.html",
+        "/cyclesense-web/app/main-36PM6NXS.js",
+        "/cyclesense-web/app/manifest.webmanifest",
+        "/cyclesense-web/app/styles-IIRXBNIX.css"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/cyclesense-web/app/chunk-BS5zkKbx.js": "e07b10687a13bdcf6f15bff8b22f8144f86a0065",
+    "/cyclesense-web/app/chunk-C1S25c3p.js": "4f86d183d2bd7df1001c5047fed37332bf2bc76c",
+    "/cyclesense-web/app/chunk-CbDfCCw6.js": "9528b20d01e2c46adc989620d9a9e1b52fb37202",
+    "/cyclesense-web/app/chunk-CiGAJDy8.js": "ecca8a2f7dca61016f1fe505dccf8491e979cee7",
+    "/cyclesense-web/app/chunk-D-bKlIP9.js": "e35424cf656838bc3e485c6173fb781e4de2b468",
+    "/cyclesense-web/app/chunk-D4R8nZct.js": "36dca7cc7375730e80d4252468220297fb2ed2b3",
+    "/cyclesense-web/app/chunk-DIlvfR5T.js": "67351bbd389bf9f861f77ee842a1ad63678693c6",
+    "/cyclesense-web/app/chunk-DfL3YGVQ.js": "7e9260f51db93d91c9fe5af3937ac705feaca5fd",
+    "/cyclesense-web/app/chunk-DyGQA8at.js": "c803c0b83160fbe1f78298847843c9204940c6d7",
+    "/cyclesense-web/app/chunk-Lcr4nHB2.js": "4773172ff286dd21cd300741061a98afa15f08cb",
+    "/cyclesense-web/app/chunk-QBnAu9yj.js": "117275055c77e99ab9e7cbe5c2d7c1ad3511a575",
+    "/cyclesense-web/app/chunk-WXZj8FlC.js": "80f85cb9cd8291c5c5aad5dc4167808f1727ab16",
+    "/cyclesense-web/app/chunk-lf_ehjO1.js": "80faf633e65dfb60055ea78f070eca6909f7dcaf",
+    "/cyclesense-web/app/icono-192.png": "ee356411389bd8ded7313a80014d34c64ae59635",
+    "/cyclesense-web/app/icono-512.png": "1b0464701437e2b9df0da3dc040503b8f1be7283",
+    "/cyclesense-web/app/icono.svg": "74ea28e82e7575bee651861a1bc164193a19d3be",
+    "/cyclesense-web/app/index.html": "d78d612c43d99c3421428a5177c9f23e308bbc3d",
+    "/cyclesense-web/app/main-36PM6NXS.js": "409f65b400d13989c492624d142e11c03f093bfb",
+    "/cyclesense-web/app/manifest.webmanifest": "2c06bc21ad422ce43ad3dd6c0e6687ffa1736339",
+    "/cyclesense-web/app/styles-IIRXBNIX.css": "a2fece61b52321685927e1ef909a40e6c2d245e9"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/api\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/openapi\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/health$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}

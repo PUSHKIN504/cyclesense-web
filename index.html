@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>CycleSense · seguimiento menstrual con predicciones honestas</title>
+  <meta name="description" content="Predice la próxima menstruación mostrando cuánta incertidumbre hay. Todo se calcula y se guarda cifrado en el dispositivo.">
+  <link rel="icon" href="app/icono.svg" type="image/svg+xml">
+  <style>
+    :root { --bg: #f5f6fb; --card: #fff; --ink: #1b1c2b; --soft: #55586e; --accent: #3f3aa8; --on: #fff; --line: #dcdeea; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #13141f; --card: #1d1e2d; --ink: #f1f1f8; --soft: #b0b3c8; --accent: #aca4ff; --on: #17162e; --line: #34364a; } }
+    * { box-sizing: border-box; margin: 0; } body { background: var(--bg); color: var(--ink); font: 1.0625rem/1.6 system-ui, sans-serif; }
+    main { max-width: 44rem; margin: auto; padding: clamp(32px, 9vh, 96px) 20px 56px; display: grid; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; } .brand img { border-radius: 10px; }
+    h1 { font-size: clamp(1.8rem, 6vw, 2.6rem); line-height: 1.15; letter-spacing: -.02em; text-wrap: balance; } h2 { font-size: 1.1rem; }
+    .soft { color: var(--soft); } .row { display: flex; flex-wrap: wrap; gap: 12px; }
+    a.button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font-weight: 650; text-decoration: none; } a.main { background: var(--accent); border-color: var(--accent); color: var(--on); }
+    a.button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    section { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; display: grid; gap: 10px; } ul { padding-left: 1.2rem; display: grid; gap: 6px; } small { font-size: .9rem; }
+  </style>
+</head>
+<body><main>
+  <p class="brand"><img src="app/icono.svg" alt="" width="40" height="40">CycleSense</p>
+  <h1>Predice la próxima menstruación y dice qué tan segura está</h1>
+  <p class="soft">En lugar de una sola fecha, muestra la probabilidad de cada día. Todo se calcula en el teléfono y se guarda cifrado ahí mismo, también sin internet.</p>
+  <div class="row"><a class="button main" href="demo/">Ver la demostración</a><a class="button" href="app/">Abrir la app</a></div>
+  <section><h2>Qué hay detrás</h2><ul>
+    <li>Modelo probabilístico evaluado con 3144 ciclos reales, siempre en orden cronológico: 2,9 días de error medio.</li>
+    <li>Fases del ciclo estimadas como probabilidades, con temperatura y pruebas de ovulación opcionales.</li>
+    <li>Análisis exploratorio de sueño, estrés, actividad y peso, con corrección por comparaciones múltiples.</li>
+    <li>Web en Angular. El proyecto completo incluye además una API en ASP.NET Core, SQL Server y el motor original en Python; esta versión publicada no los usa.</li>
+  </ul></section>
+  <section><h2>Qué no es</h2><p>No es un método anticonceptivo, no indica días fértiles ni «seguros», no diagnostica y no es un dispositivo médico. Es un proyecto personal en fase experimental, para mayores de 18 años.</p></section>
+  <p class="soft"><small>La demostración usa datos inventados. Los datos de evaluación son de Stanford y Najmabadi (2023), Universidad de Utah, doi:10.7278/S50d-4gxs-s4hj.</small></p>
+</main></body>
+</html>
